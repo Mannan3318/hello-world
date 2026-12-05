@@ -18,15 +18,14 @@ A simple web application built using Node.js, HTML and CSS as part of the SDM Te
 
 ## Features
 
-- Basic HTTP server using Node.js.
-- Styled Hello World webpage.
-- Static file routing for HTML and CSS.
-- 404 response for invalid routes.
+-> Simple and clean webpage design.
+-> Built using Node.js, HTML and CSS.
+-> Displays a welcome message through a local web server.
+-> Handles invalid URLs with a 404 response.
 
 ## What I Learned
 
-- Setting up a Node.js project.
-- Creating and running an HTTP server.
-- Connecting frontend files to a backend server.
-- Understanding basic HTTP requests and responses.
-- Using Git for version control and meaningful commits.
+-> Setting up and running a Node.js server.
+-> Connecting HTML and CSS with the backend.
+-> Understanding how a browser communicates with a server.
+-> Using Git and GitHub to manage project changes.

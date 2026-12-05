@@ -1,21 +1,23 @@
 body {
-    background-color: #0f172a;
-    color: white;
-    font-family: Arial, sans-serif;
+    background-color: #F5E6CA;
+    color: #4B2E2B;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    height: 80vh;
     margin: 0;
 }
 
 h1 {
     font-size: 60px;
-    color: #38bdf8;
+    color: #4B2E2B;
+    margin-bottom: 20px;
 }
 
 p {
     font-size: 20px;
-    color: #cbd5e1;
+    color: #556B2F;
+    margin-bottom: 0px;
 }
